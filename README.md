@@ -2,6 +2,7 @@
 
 This project implements various mathematical series calculations using Python. It is designed to help understand fundamental concepts of series in mathematics and their implementation in code.
 
+----
 🚀 Features
 ✅ Arithmetic Series (AP)
 ✅ Geometric Series (GP)
@@ -11,6 +12,8 @@ This project implements various mathematical series calculations using Python. I
 ✅ Factorial-based Series
 ✅ User-friendly input system
 ✅ Clean and modular Python code
+
+----
 🧠 Concepts Covered
 Mathematical series and sequences
 Iterative and recursive approaches
