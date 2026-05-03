@@ -4,14 +4,23 @@ This project implements various mathematical series calculations using Python. I
 
 ----
 🚀 Features
+--
 ✅ Arithmetic Series (AP)
+--
 ✅ Geometric Series (GP)
+--
 ✅ Harmonic Series
+--
 ✅ Sum of Natural Numbers
+--
 ✅ Sum of Squares / Cubes
+--
 ✅ Factorial-based Series
+--
 ✅ User-friendly input system
+--
 ✅ Clean and modular Python code
+--
 
 ----
 🧠 Concepts Covered
